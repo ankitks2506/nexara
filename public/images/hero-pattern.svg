@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061528"/>
+      <stop offset="45%" stop-color="#0b1f3a"/>
+      <stop offset="75%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="facetBlue" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="facetGreen" x1="0%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#061528" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <g opacity="0.35">
+    <polygon points="0,520 220,420 220,720 0,780" fill="#1e40af"/>
+    <polygon points="220,420 420,480 420,760 220,720" fill="#2563eb"/>
+    <polygon points="420,480 640,400 640,740 420,760" fill="#0ea5e9"/>
+    <polygon points="640,400 860,460 860,780 640,740" fill="#047857"/>
+    <polygon points="860,460 1080,380 1080,720 860,780" fill="#10b981"/>
+    <polygon points="1080,380 1320,450 1320,760 1080,720" fill="#65a30d"/>
+    <polygon points="1320,450 1600,390 1600,820 1320,760" fill="#15803d"/>
+  </g>
+  <path d="M0 620 C260 560 420 700 700 640 C980 580 1200 720 1600 650 L1600 900 L0 900 Z" fill="url(#sea)"/>
+  <g transform="translate(980,180) scale(1.15)" opacity="0.9">
+    <polygon points="0,180 70,40 70,140" fill="url(#facetBlue)"/>
+    <polygon points="70,40 140,0 70,140" fill="#38bdf8"/>
+    <polygon points="70,140 140,0 210,60" fill="url(#facetGreen)"/>
+    <polygon points="70,140 210,60 160,200" fill="#84cc16"/>
+    <polygon points="70,140 160,200 40,220" fill="#065f46"/>
+  </g>
+  <g stroke="rgba(255,255,255,0.08)" stroke-width="1" fill="none">
+    <path d="M0 200 L400 80 L800 220 L1200 60 L1600 180"/>
+    <path d="M0 300 L350 180 L750 320 L1150 160 L1600 280"/>
+  </g>
+</svg>
