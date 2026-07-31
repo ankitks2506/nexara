@@ -8,12 +8,12 @@ export default function Footer() {
     <footer className="bg-navy-deep text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         <div>
-          <div className="flex items-center gap-3">
-            <img src={company.logo} alt="" className="h-12 w-auto" />
-            <div>
-              <p className="text-lg font-bold tracking-wide">{company.shortName}</p>
-              <p className="text-xs uppercase tracking-[0.2em] text-green/90">Global Trade Pvt Ltd</p>
-            </div>
+          <div className="flex items-center">
+            <img
+              src={`${company.logoLockup}?v=18`}
+              alt={`${company.name} logo`}
+              className="h-14 w-auto max-w-[18rem] object-contain object-left sm:h-16 sm:max-w-[22rem]"
+            />
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
             {company.description}

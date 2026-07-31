@@ -30,27 +30,22 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled || open
-          ? 'border-b border-white/10 bg-navy-deep/95 shadow-lg shadow-navy/20 backdrop-blur-md'
-          : 'bg-transparent'
+      className={`fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/50 backdrop-blur-md transition-shadow duration-300 ${
+        scrolled || open ? 'shadow-lg shadow-black/30' : ''
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <Link to="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
+        <Link
+          to="/"
+          className="flex min-w-0 shrink items-center"
+          onClick={() => setOpen(false)}
+          aria-label={company.name}
+        >
           <img
-            src={company.logo}
-            alt={`${company.name} logo`}
-            className="h-11 w-auto sm:h-12"
+            src={`${company.logoLockup}?v=18`}
+            alt=""
+            className="h-[3.306rem] w-auto max-w-[min(100%,18.5rem)] object-contain object-left sm:h-[3.637rem] sm:max-w-[22.5rem] lg:h-[3.968rem] lg:max-w-[25.1rem]"
           />
-          <span className="hidden leading-tight sm:block">
-            <span className="block text-sm font-bold tracking-[0.18em] text-white">
-              {company.shortName}
-            </span>
-            <span className="block text-[10px] font-medium uppercase tracking-[0.22em] text-green/90">
-              Global Trade
-            </span>
-          </span>
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
@@ -63,7 +58,7 @@ export default function Header() {
                 `rounded-md px-3 py-2 text-sm font-medium transition ${
                   isActive
                     ? 'bg-white/10 text-white'
-                    : 'text-white/75 hover:bg-white/5 hover:text-white'
+                    : 'text-white/70 hover:bg-white/5 hover:text-white'
                 }`
               }
             >
@@ -72,7 +67,7 @@ export default function Header() {
           ))}
           <a
             href={`tel:${company.phoneTel}`}
-            className="ml-2 rounded-md bg-gradient-to-r from-blue to-emerald px-4 py-2 text-sm font-semibold text-white shadow-md shadow-blue/30 transition hover:brightness-110"
+            className="ml-2 rounded-md bg-gradient-to-r from-blue to-emerald px-4 py-2 text-sm font-semibold text-white shadow-md shadow-black/40 transition hover:brightness-110"
           >
             Call Us
           </a>
@@ -99,7 +94,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-navy-deep px-4 py-4 lg:hidden">
+        <div className="border-t border-white/10 bg-black/80 px-4 py-4 backdrop-blur-md lg:hidden">
           <nav className="flex flex-col gap-1">
             {links.map((link) => (
               <NavLink
@@ -109,7 +104,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
                   `rounded-md px-3 py-3 text-base font-medium ${
-                    isActive ? 'bg-white/10 text-white' : 'text-white/80'
+                    isActive ? 'bg-white/10 text-white' : 'text-white/75'
                   }`
                 }
               >

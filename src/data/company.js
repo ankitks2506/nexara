@@ -7,11 +7,13 @@ export const company = {
   established: 2026,
   phone: '+91 84336 60057',
   phoneTel: '+918433660057',
-  email: 'amar.rajput@gmail.com',
+  email: 'amar@nexaraglobaltrade.com',
   address: 'Eden Rose, Beverly Park, Mira Road East, Thane - 401107',
   city: 'Mumbai, India',
   whatsappUrl: 'https://wa.me/918433660057',
-  logo: '/brand/logo.png',
+  logo: '/brand/logo-full.png',
+  logoMark: '/brand/logo-mark.png',
+  logoLockup: '/brand/logo-lockup.png',
   certificates: [
     {
       id: 'gst',
